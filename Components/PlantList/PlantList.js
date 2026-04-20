@@ -70,7 +70,7 @@ const PlantGrid = styled.ul`
   align-content: center;
   row-gap: 20px;
   column-gap: 32px;
-
+  overscroll-behavior: contain;
   @media (min-width: 600px) {
     grid-template-columns: repeat(3, 1fr);
   }
